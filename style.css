@@ -1,0 +1,128 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    display: inline-block;
+    margin: auto;
+    padding: 0px;
+    position: absolute;
+    top: 200px;
+    left:35%;
+    height: 100vh;
+    background-image: url("Camp\ wallpaper.jpg");
+    background-attachment: fixed;
+}
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(9, 180, 123);
+    position: relative;
+    bottom: 170;
+    text-transform: capitalize;
+    text-align: center;
+    font-weight: 500;
+    text-shadow: 2px 2px 20px rgb(126, 164, 146);
+}
+h2{
+    position: relative;
+    top: 100px;
+    color:      rgb(26, 50, 42);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    opacity: 0.7;
+    font-size: small;
+}
+h3{
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ position: relative;
+ bottom: 35px;
+ font-size: xx-large;
+
+}
+form{
+    text-align: center;
+    font-size: large;
+    color: rgb(231, 226, 237);
+    border:solid rgb(11, 120, 84);
+    border-radius: 10px;
+    background-color: rgb(13, 48, 41);
+    position: relative;
+    bottom: 160px;
+    padding: 0px;
+    padding-left: 100px;
+    padding-right: 100px;
+    width: 300px;
+    height: 380px;
+    box-shadow: 2px 2px 20px rgb(1, 9, 5);
+}
+label{
+    font-size: medium;
+    font-family:Arial, Helvetica, sans-serif;
+    position: relative;
+    bottom: 60px;
+}
+a{
+    text-decoration: none;
+    color: rgb(2, 65, 44);
+    
+}
+img{
+    background: transparent;
+    position: relative;
+}
+input{
+    border-radius: 10px;
+    background-color: rgb(10, 98, 68);
+     position: relative;
+    bottom: 60px;
+    width: 300px;
+    height: 30px;
+}
+input:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    background-color: rgb(189, 205, 201);
+    border-color: rgb(0, 150, 100);
+    box-shadow: 7px 7px 30px ;
+}
+form:hover{
+    transform:scale(1.1);
+    transition: all 0.3s ease ;
+    background-color: rgb(3, 44, 30);
+    border-color: rgb(46, 88, 72);
+    box-shadow: 7px 7px 20px ;
+    background: transparent;
+}
+button{
+    position: relative;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    bottom: 30px;
+    color:rgb(25, 26, 26);
+    border:2px solid rgb(21, 21, 21);
+    border-radius: 7px;
+    background-color: rgb(24, 25, 24);
+    padding: 7px;
+    width: 300px; 
+    backface-visibility: hidden;
+    font-weight: bolder;
+}
+a img:hover{
+    transform:scale(1.1);
+    transition: all 0.3 ease ;
+    background-color: rgb(27, 67, 53);
+    box-shadow: 7px 7px 30px;
+    background: transparent;
+    filter:grayscale(50%);
+    color: rgb(6, 11, 10);
+}
+button:hover{
+    transform:scale(1.1);
+    transition: all 0.3 ease ;
+    background-color: rgb(2, 7, 6);
+    border-color: rgb(1, 14, 9);
+    box-shadow: 7px 7px 30px;
+}
+h1:hover{
+    transition: all 0.3s ease ;
+    color: aquamarine;
+    border-color: rgb(0, 150, 100);
+    
+}
